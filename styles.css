@@ -1,0 +1,23 @@
+/* ========================================
+   MAIN STYLESHEET
+   Imports all modular CSS files
+======================================== */
+
+/* Design System Foundation */
+@import url('css/variables.css');
+@import url('css/base.css');
+
+/* Reusable Components */
+@import url('css/components.css');
+
+/* Layout & Structure */
+@import url('css/layout.css');
+
+/* Section-Specific Styles */
+@import url('css/hero.css');
+@import url('css/summary.css');
+@import url('css/projects.css');
+@import url('css/pages.css');
+
+/* Homepage Index Layout */
+@import url('css/index-layout.css');

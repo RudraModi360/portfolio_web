@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Rudra Modi's Research - Papers and publications on AI, Machine Learning, and Deep Learning">
+    <title>Research | Rudra Modi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-bracket">[</span><span class="logo-letter">r</span><span
+                    class="logo-bracket">]</span><span class="logo-text">udra</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link"><span class="logo-bracket">/</span> home</a>
+                <a href="projects.html" class="nav-link"><span class="logo-bracket">/</span> projects</a>
+                <a href="papers.html" class="nav-link active"><span class="logo-bracket">/</span> research</a>
+                <a href="resume.html" class="nav-link"><span class="logo-bracket">/</span> resume</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <a href="index.html" class="mobile-link">[h]ome</a>
+        <a href="projects.html" class="mobile-link">[p]rojects</a>
+        <a href="papers.html" class="mobile-link active">[r]esearch</a>
+        <a href="resume.html" class="mobile-link">[c]v</a>
+    </div>
+
+    <main class="main-content">
+        <!-- Page Header -->
+        <header class="page-header">
+            <h1 class="page-title">/ research</h1>
+            <p class="page-subtitle">Papers I've studied and implemented, with key takeaways</p>
+        </header>
+
+        <!-- Papers List -->
+        <section class="page-content">
+            <div class="content-container">
+                <div class="papers-list">
+
+                    <!-- Attention Is All You Need -->
+                    <article class="paper-card">
+                        <span class="paper-year">2017</span>
+                        <div class="paper-info">
+                            <h3>Attention Is All You Need</h3>
+                            <p>Vaswani et al. • The foundational paper introducing the Transformer architecture that
+                                revolutionized NLP and became the basis for models like GPT and BERT.</p>
+                            <p class="paper-takeaway">
+                                <strong>Key Takeaway:</strong> Self-attention mechanisms can replace recurrence
+                                entirely, enabling parallel computation and capturing long-range dependencies more
+                                effectively.
+                            </p>
+                            <div class="paper-links">
+                                <a href="https://arxiv.org/abs/1706.03762" target="_blank" class="project-link">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    arXiv
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Show and Tell -->
+                    <article class="paper-card">
+                        <span class="paper-year">2015</span>
+                        <div class="paper-info">
+                            <h3>Show and Tell: A Neural Image Caption Generator</h3>
+                            <p>Vinyals et al. • Introduced the encoder-decoder framework for image captioning using CNN
+                                features and LSTM language models.</p>
+                            <p class="paper-takeaway">
+                                <strong>Key Takeaway:</strong> CNN-LSTM architecture effectively bridges visual
+                                understanding and language generation. Implemented this in my Advanced Image Captioning
+                                project.
+                            </p>
+                            <div class="paper-links">
+                                <a href="https://arxiv.org/abs/1411.4555" target="_blank" class="project-link">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    arXiv
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Neural Machine Translation with Attention -->
+                    <article class="paper-card">
+                        <span class="paper-year">2015</span>
+                        <div class="paper-info">
+                            <h3>Neural Machine Translation by Jointly Learning to Align and Translate</h3>
+                            <p>Bahdanau et al. • Introduced the attention mechanism for sequence-to-sequence models,
+                                allowing the decoder to focus on relevant parts of the input.</p>
+                            <p class="paper-takeaway">
+                                <strong>Key Takeaway:</strong> Attention enables models to dynamically weight input
+                                features, solving the bottleneck problem in fixed-length encoding. Applied Bahdanau
+                                attention in my image captioning work.
+                            </p>
+                            <div class="paper-links">
+                                <a href="https://arxiv.org/abs/1409.0473" target="_blank" class="project-link">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    arXiv
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- YOLO -->
+                    <article class="paper-card">
+                        <span class="paper-year">2016</span>
+                        <div class="paper-info">
+                            <h3>You Only Look Once: Unified, Real-Time Object Detection</h3>
+                            <p>Redmon et al. • Pioneering work that frames object detection as a single regression
+                                problem, enabling real-time detection speeds.</p>
+                            <p class="paper-takeaway">
+                                <strong>Key Takeaway:</strong> Single-shot detection enables real-time applications.
+                                Used YOLOv8 in MARG for traffic vehicle detection at 30+ FPS.
+                            </p>
+                            <div class="paper-links">
+                                <a href="https://arxiv.org/abs/1506.02640" target="_blank" class="project-link">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    arXiv
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ResNet -->
+                    <article class="paper-card">
+                        <span class="paper-year">2015</span>
+                        <div class="paper-info">
+                            <h3>Deep Residual Learning for Image Recognition</h3>
+                            <p>He et al. • Introduced skip connections that enable training of very deep networks by
+                                solving the vanishing gradient problem.</p>
+                            <p class="paper-takeaway">
+                                <strong>Key Takeaway:</strong> Residual connections are fundamental to deep network
+                                training. Used ResNet-101 as the encoder backbone in my image captioning project.
+                            </p>
+                            <div class="paper-links">
+                                <a href="https://arxiv.org/abs/1512.03385" target="_blank" class="project-link">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    arXiv
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Language Models are Few-Shot Learners -->
+                    <article class="paper-card">
+                        <span class="paper-year">2020</span>
+                        <div class="paper-info">
+                            <h3>Language Models are Few-Shot Learners (GPT-3)</h3>
+                            <p>Brown et al. • Demonstrated that scaling language models enables impressive few-shot and
+                                zero-shot learning capabilities.</p>
+                            <p class="paper-takeaway">
+                                <strong>Key Takeaway:</strong> Scale and in-context learning can emerge powerful
+                                capabilities without fine-tuning. This understanding informs my work on AI agents and
+                                LLM applications.
+                            </p>
+                            <div class="paper-links">
+                                <a href="https://arxiv.org/abs/2005.14165" target="_blank" class="project-link">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    arXiv
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <h3 class="footer-title">/ links</h3>
+            <div class="social-links">
+                <a href="mailto:rudramodi9560@gmail.com" class="social-link">
+                    <span class="link-key">[e]</span>mail
+                </a>
+                <a href="https://linkedin.com/in/rudra-modi" target="_blank" class="social-link">
+                    <span class="link-key">[l]</span>inkedin
+                </a>
+                <a href="https://github.com/RudraModi360" target="_blank" class="social-link">
+                    <span class="link-key">[g]</span>ithub
+                </a>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Rudra Modi. Built with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

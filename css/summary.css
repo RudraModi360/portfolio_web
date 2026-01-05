@@ -1,0 +1,244 @@
+/* ========================================
+   SUMMARY SECTION STYLES
+======================================== */
+
+.summary-section {
+    padding: var(--space-2xl) var(--space-xl);
+    background: var(--bg-secondary);
+}
+
+.summary-container {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    display: grid;
+    gap: var(--space-lg);
+}
+
+.summary-block {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    backdrop-filter: blur(10px);
+    transition: all var(--transition-base);
+}
+
+.summary-block:hover {
+    border-color: var(--border-medium);
+    transform: translateY(-2px);
+}
+
+/* === EDUCATION === */
+.education-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+.edu-main h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.edu-institution {
+    color: var(--text-tertiary);
+    font-size: var(--text-sm);
+}
+
+.edu-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--space-xs);
+}
+
+.edu-year {
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+}
+
+.edu-score {
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+    color: var(--accent-secondary);
+    background: rgba(139, 92, 246, 0.1);
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-sm);
+}
+
+/* === EXPERIENCE === */
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.exp-card {
+    padding-left: var(--space-lg);
+    border-left: 2px solid var(--border-medium);
+    position: relative;
+}
+
+.exp-card::before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top: 0;
+    width: 8px;
+    height: 8px;
+    background: var(--accent-primary);
+    border-radius: 50%;
+}
+
+.exp-header {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+    margin-bottom: var(--space-xs);
+}
+
+.exp-header h3 {
+    font-size: var(--text-base);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+}
+
+.exp-company {
+    font-size: var(--text-sm);
+    color: var(--accent-secondary);
+}
+
+.exp-duration {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: var(--space-sm);
+}
+
+.exp-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.exp-highlights li {
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    padding-left: var(--space-md);
+    position: relative;
+}
+
+.exp-highlights li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--text-muted);
+}
+
+/* === SKILLS === */
+.skills-grid {
+    display: grid;
+    gap: var(--space-lg);
+}
+
+.skill-category h4 {
+    font-size: var(--text-xs);
+    font-weight: var(--font-semibold);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--space-sm);
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.skill-tag {
+    font-size: var(--text-xs);
+    padding: var(--space-xs) var(--space-md);
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-full);
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+}
+
+.skill-tag:hover {
+    border-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.skill-tag.highlight {
+    background: rgba(139, 92, 246, 0.15);
+    border-color: rgba(139, 92, 246, 0.3);
+    color: var(--accent-secondary);
+}
+
+/* === ACHIEVEMENTS === */
+.achievement-card {
+    display: flex;
+    gap: var(--space-lg);
+    align-items: flex-start;
+}
+
+.achievement-badge {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(234, 179, 8, 0.2), rgba(245, 158, 11, 0.1));
+    border: 1px solid rgba(234, 179, 8, 0.3);
+    border-radius: var(--radius-md);
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.achievement-content h3 {
+    font-size: var(--text-base);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.achievement-content p {
+    font-size: var(--text-sm);
+    color: var(--text-tertiary);
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .summary-section {
+        padding: var(--space-2xl) var(--space-md);
+    }
+
+    .education-card {
+        flex-direction: column;
+    }
+
+    .edu-meta {
+        align-items: flex-start;
+        flex-direction: row;
+        gap: var(--space-md);
+    }
+
+    .achievement-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .achievement-badge {
+        margin: 0 auto;
+    }
+}
