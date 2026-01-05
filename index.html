@@ -17,6 +17,32 @@
 </head>
 
 <body>
+    <!-- Global Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-bracket">[</span><span class="logo-letter">r</span><span
+                    class="logo-bracket">]</span><span class="logo-text">udra</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active"><span class="logo-bracket">/</span> home</a>
+                <a href="projects.html" class="nav-link"><span class="logo-bracket">/</span> projects</a>
+                <a href="papers.html" class="nav-link"><span class="logo-bracket">/</span> research</a>
+                <a href="resume.html" class="nav-link"><span class="logo-bracket">/</span> resume</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <a href="index.html" class="mobile-link active">[h]ome</a>
+        <a href="projects.html" class="mobile-link">[p]rojects</a>
+        <a href="papers.html" class="mobile-link">[r]esearch</a>
+        <a href="resume.html" class="mobile-link">[c]v</a>
+    </div>
+
     <main class="main-container">
         <!-- Left Column: About -->
         <section class="intro-column">
@@ -68,24 +94,8 @@
 
         <!-- Right Column: Index -->
         <section class="index-column">
-            <nav class="index-nav">
-                <a href="#experience" class="index-item">
-                    <span class="index-key">/</span>
-                    <span class="index-label">experience</span>
-                </a>
-                <a href="projects.html" class="index-item">
-                    <span class="index-key">/</span>
-                    <span class="index-label">projects</span>
-                </a>
-                <a href="papers.html" class="index-item">
-                    <span class="index-key">/</span>
-                    <span class="index-label">research</span>
-                </a>
-                <a href="resume.html" class="index-item">
-                    <span class="index-key">/</span>
-                    <span class="index-label">resume</span>
-                </a>
-            </nav>
+            <!-- Index Nav Removed in favor of Global Nav -->
+            <!-- <nav class="index-nav">...</nav> -->
 
             <!-- Experience Section -->
             <section class="content-section" id="experience">

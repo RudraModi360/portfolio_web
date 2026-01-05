@@ -12,7 +12,10 @@
     max-width: 90%;
     /* Use 90% of screen width */
     margin: 0 auto;
+    margin: 0 auto;
     padding: var(--space-2xl);
+    padding-top: calc(var(--nav-height) + var(--space-xl));
+    /* Add top padding for navbar */
     gap: var(--space-4xl);
     /* More breathing room */
 }
@@ -20,7 +23,8 @@
 /* === LEFT COLUMN: INTRO === */
 .intro-column {
     position: sticky;
-    top: var(--space-2xl);
+    top: calc(var(--nav-height) + var(--space-lg));
+    /* Stick below navbar */
     /* Ensure sidebar is scrollable if content exceeds viewport */
     max-height: calc(100vh - var(--space-4xl));
     overflow-y: auto;
